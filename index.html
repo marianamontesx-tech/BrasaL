@@ -657,8 +657,8 @@ html,body,
 <p class="brand-story-copy">Cocina a fuego lento, con técnicas de brasa y ahumado, donde lo simple se convierte en una experiencia extraordinaria.</p>
 <a class="brand-instagram" href="https://www.instagram.com/braslenta/" target="_blank" rel="noopener noreferrer">@braslenta</a>
 </div><footer class="footer home-footer"><p>© 2026 <a href="https://www.instagram.com/praderawork/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Instagram de Pradera">Pradera · Desarrollo y diseño</a></p></footer></section>
-<section class="content view" id="cocina"><div class="menu-top"><div class="menu-topline"><button class="back" onclick="showHome();return false">← Carta</button><b style="font:800 20px var(--display);color:var(--red)">COCINA</b></div><nav class="nav" id="navFood"></nav></div><div id="sectionsFood"></div></section>
-<section class="content drink view" id="bebidas"><div class="menu-top"><div class="menu-topline"><button class="back" onclick="showHome();return false">← Carta</button><b style="font:800 20px var(--display);color:var(--red)">BEBIDAS</b></div><nav class="nav" id="navDrinks"></nav></div><div id="sectionsDrinks"></div></section>
+<section class="content view" id="cocina"><div class="menu-top"><div class="menu-topline"><button class="back" onclick="showHome();return false">← Carta</button><b style="font:800 20px var(--display);color:#050505">COCINA</b></div><nav class="nav" id="navFood"></nav></div><div id="sectionsFood"></div></section>
+<section class="content drink view" id="bebidas"><div class="menu-top"><div class="menu-topline"><button class="back" onclick="showHome();return false">← Carta</button><b style="font:800 20px var(--display);color:#050505">BEBIDAS</b></div><nav class="nav" id="navDrinks"></nav></div><div id="sectionsDrinks"></div></section>
 </main>
 
 <div class="cart-backdrop" id="cartBackdrop" onclick="toggleCart(false)"></div><aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="carthead"><div><span class="cart-eyebrow">BRASA LENTA · TU SELECCIÓN</span><b id="cartTitle">Mi pedido <span class="cart-title-count" id="cartTitleCount">(0)</span></b></div><button class="closecart" onclick="toggleCart(false)" aria-label="Cerrar pedido">×</button></div><div class="cartbody" id="cartbody"></div><div class="cartfoot"><div class="total"><span>Total</span><span id="total">$0</span></div><p class="cart-note">Este es tu pedido hasta el momento. Cuando llegue el mesero, puedes mostrarle esta pantalla.</p><button class="clear-cart" onclick="clearCart()">Vaciar pedido</button></div></aside><div class="toast" id="toast" role="status" aria-live="polite"></div><div class="size-backdrop" id="sizeBackdrop" role="dialog" aria-modal="true" aria-labelledby="sizeTitle"><div class="size-modal"><h3 id="sizeTitle">Elige el tamaño</h3><p id="sizeProductName">¿Cómo la prefieres?</p><div class="size-options" id="sizeOptions"></div><button class="size-cancel" type="button" onclick="closeSizeModal()">Cancelar</button></div></div>
@@ -786,3 +786,6 @@ document.addEventListener('click',function(event){
 });
 renderGroup('Comida','navFood','sectionsFood');renderGroup('Bebidas','navDrinks','sectionsDrinks');showHome();renderCart();
 </script></body></html>
+
+/* Ajuste: títulos de pestañas Cocina y Bebidas en negro */
+.menu-topline > b{color:#050505!important}
